@@ -1,0 +1,105 @@
+{
+  "app": {
+    "title": "Mim'in Odası",
+    "subtitle": "Gizli Ajan Planlayıcısı",
+    "loading": "Gizli üs hazırlanıyor..."
+  },
+  "nav": {
+    "today": "Bugün",
+    "week": "Hafta",
+    "month": "Ay",
+    "projects": "Projeler",
+    "habits": "Alışkanlık",
+    "stats": "İstatistik",
+    "board": "Pano",
+    "wardrobe": "Dolap",
+    "settings": "Ayarlar"
+  },
+  "categories": {
+    "work": "İş",
+    "study": "Ders",
+    "home": "Ev",
+    "sport": "Spor",
+    "rest": "Dinlenme",
+    "personal": "Kişisel"
+  },
+  "common": {
+    "save": "Kaydet",
+    "cancel": "Vazgeç",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "back": "Geri",
+    "next": "Devam",
+    "skip": "Atla",
+    "done": "Tamam",
+    "undo": "Geri al",
+    "completedStamp": "TAMAMLANDI",
+    "minutesShort": "dk",
+    "hoursShort": "sa",
+    "quickDumpShortcut": "Gizli not defteri (Ctrl+K)"
+  },
+  "room": {
+    "title": "Mim'in Gizli Üssü",
+    "collapse": "Odayı küçült",
+    "expand": "Mim'in odasını aç",
+    "statusIdle": "Üste nöbette",
+    "statusSleep": "Uyuyor",
+    "cookieJar": "Kurabiye Kavanozu"
+  },
+  "onboarding": {
+    "step1Title": "Merhaba, ben Ajan Mim!",
+    "step1Subtitle": "Gizli üssümüze hoş geldin. Sana nasıl sesleneyim?",
+    "namePlaceholder": "Adın veya kod adın...",
+    "step2Title": "Mim'in görünümünü seç",
+    "step2Subtitle": "İstediğin zaman Dolap ekranından değiştirebilirsin.",
+    "hairLabel": "Saç modeli",
+    "hairColorLabel": "Saç rengi",
+    "outfitLabel": "Üst kıyafet",
+    "step3Title": "Günlük mesai saatlerin",
+    "step3Subtitle": "Zaman çizelgemiz bu saatlere göre hazırlanacak.",
+    "wakeLabel": "Uyanma saati",
+    "sleepLabel": "Yatma saati",
+    "step4Title": "3 adımda gizli üs rehberi",
+    "tour1Title": "1. Görev dosyası ekle",
+    "tour1Desc": "Bugün ekranında ne yapacağını yazıp Enter'a bas; görevin hemen dosya olarak açılır.",
+    "tour2Title": "2. Zaman çizelgesine sürükle",
+    "tour2Desc": "Görev dosyasını istediğin saate bırak, alt kenarından çekip süresini ayarla.",
+    "tour3Title": "3. Göreve çık!",
+    "tour3Desc": "Bloktaki oynat düğmesine basınca sayaç başlar ve Mim ilgili köşeye yürür.",
+    "finishBtn": "Üsse Giriş Yap"
+  },
+  "today": {
+    "greetingMorning": "Günaydın {name}",
+    "greetingDay": "İyi günler {name}",
+    "greetingEvening": "İyi akşamlar {name}",
+    "backToToday": "Bugüne dön",
+    "taskPlaceholder": "Ne yapacaksın?",
+    "taskListTitle": "Görev Dosyaları",
+    "timelineTitle": "Zaman Çizelgesi",
+    "startMission": "Göreve çık"
+  },
+  "screens": {
+    "stageNotice": "Bu ekranın tüm özellikleri ilgili aşamada eksiksiz eklenecek.",
+    "todayReady": "Aşama 2'de görev dosyaları ve sürükle-bırak zaman çizelgesi buraya gelecek.",
+    "weekReady": "Aşama 5'te 3 haftalık hedef ve 7 günlük sürükle-bırak takvimi burada olacak.",
+    "monthReady": "Aşama 5'te pastel aylık takvim, etkinlikler ve ayın niyetleri burada olacak.",
+    "projectsReady": "Aşama 7'de odak projeleri ve tekrarlı adımlar burada olacak.",
+    "habitsReady": "Aşama 6'da alışkanlıklar, uyku kaydı ve Ajan Raporu fişi burada olacak.",
+    "statsReady": "Aşama 8'de piksel grafikler ve zaman dağılımları burada olacak.",
+    "boardReady": "Aşama 9'da fotoğraf ve notlarla Hayal Panosu burada olacak.",
+    "wardrobeReady": "Aşama 9'da Dolap ve Görev Modu hazine sandığı burada olacak.",
+    "settingsTitle": "Ayarlar",
+    "settingsSaved": "Ayarlar kaydedildi!"
+  },
+  "settings": {
+    "agentName": "Ajan Adı",
+    "wakeTime": "Uyanma Saati",
+    "sleepTime": "Yatma Saati",
+    "soundEnabled": "Yumuşak bildirim sesleri",
+    "notificationsEnabled": "Masaüstü bildirimleri",
+    "questModeEnabled": "Görev modu (yıldız & hazine sandığı)",
+    "reducedMotion": "Animasyonları azalt",
+    "dbStatus": "Yerel SQLite veritabanı aktif (Sürüm {version})"
+  }
+}

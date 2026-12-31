@@ -1,0 +1,47 @@
+:root {
+  --bg: #FFF6F9;
+  --bg-dots: #F7DFEA;
+  --card: #FFFFFF;
+  --pink: #F5A9C4;
+  --pink-light: #FCE4EE;
+  --lilac: #C9B6E8;
+  --lilac-light: #EFE8FA;
+  --blue: #AFD4F0;
+  --blue-light: #E4F2FC;
+  --mint: #B8E2C8;
+  --mint-light: #E5F6EC;
+  --butter: #F9E2A0;
+  --butter-light: #FDF5DB;
+  --peach: #F9C6A8;
+  --peach-light: #FCECE2;
+  --ink: #4B3A55;
+  --ink-soft: #7B6A86;
+  --ink-muted: #A596B0;
+
+  --border-width: 2px;
+  --shadow-offset: 3px;
+  --radius-pixel: 4px;
+
+  --font-pixel: 'Pixelify Sans', monospace;
+  --font-body: 'Pixelify Sans', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --nav-width: 80px;
+  --room-width: 340px;
+}
+
+/* Kategori renk eşleşmeleri */
+[data-category="work"] { --cat-color: var(--lilac); --cat-bg: var(--lilac-light); }
+[data-category="study"] { --cat-color: var(--blue); --cat-bg: var(--blue-light); }
+[data-category="home"] { --cat-color: var(--butter); --cat-bg: var(--butter-light); }
+[data-category="sport"] { --cat-color: var(--mint); --cat-bg: var(--mint-light); }
+[data-category="rest"] { --cat-color: var(--pink); --cat-bg: var(--pink-light); }
+[data-category="personal"] { --cat-color: var(--peach); --cat-bg: var(--peach-light); }
+
+/* Animasyonları azalt seçeneği */
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mim\'in Odası</string>
+    <string name="title_activity_main">Mim\'in Odası</string>
+    <string name="package_name">com.mayaninodasi.app</string>
+    <string name="custom_url_scheme">com.mayaninodasi.app</string>
+</resources>
